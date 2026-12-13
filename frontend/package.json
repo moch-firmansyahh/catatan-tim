@@ -1,0 +1,27 @@
+{
+  "name": "catatan-tim-frontend",
+  "version": "1.0.0",
+  "description": "Front-end Next.js untuk aplikasi Catatan Tim (Tugas-13 Soal 4 Twelve-Factor App)",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.15",
+    "@types/node": "^22.10.5",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.0.15",
+    "typescript": "^5.7.3"
+  }
+}
